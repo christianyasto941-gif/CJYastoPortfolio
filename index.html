@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christian John O. Yasto | Junior Software Developer</title>
+  <meta name="description" content="Modern glass UI portfolio for Christian John O. Yasto — aspiring Junior Software Developer." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient layer / particles -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- App wrapper -->
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="brand__mark" aria-hidden="true">⟡</span>
+        <span class="brand__text">CJOY</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme">
+          <span class="icon-btn__icon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="section hero" id="home">
+        <div class="container hero__grid">
+          <div class="hero__left">
+            <div class="glass hero__profile" data-reveal>
+              <div class="profile__top">
+               <div class="avatar" aria-hidden="true">
+                  <div class="avatar__ring"></div>
+                  <div class="avatar__inner">
+                    <img src="cj.png" alt="Christian John O. Yasto" class="avatar__img" />
+                  </div>
+                </div>
+
+                <div class="profile__meta">
+                  <h1 class="name">Christian John O. Yasto</h1>
+                  <div class="role">
+                    <span class="role__label">Junior Software Developer</span>
+                    <span class="role__label role__label--dim">/ Associate Developer</span>
+                  </div>
+
+                  <p class="intro">
+                    Passionate IT student focused on software development, UI design, and innovative digital solutions.
+                  </p>
+
+                  <div class="typing" aria-label="Typing animation">
+                    <span class="typing__prompt">Currently exploring:</span>
+                    <span class="typing__text" id="typingText"></span>
+                    <span class="typing__cursor" aria-hidden="true">▍</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero__buttons">
+                <a class="btn btn--primary" href="#projects">
+                  <span class="btn__glow" aria-hidden="true"></span>
+                  View Projects
+                </a>
+                <a class="btn btn--ghost" href="#contact">
+                  Contact Me
+                </a>
+              </div>
+
+              <div class="profile__stats">
+                <div class="stat">
+                  <div class="stat__value">BS IT</div>
+                  <div class="stat__label">Student</div>
+                </div>
+                <div class="stat">
+                  <div class="stat__value">UI + Dev</div>
+                  <div class="stat__label">Glass & Systems</div>
+                </div>
+                <div class="stat">
+                  <div class="stat__value">Self-driven</div>
+                  <div class="stat__label">Continuous Learning</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__right" data-reveal>
+            <div class="glass panel">
+              <h2 class="panel__title">Professional Background</h2>
+              <p class="panel__text">
+                Passion for software development and continuous learning — building clean interfaces and dependable systems.
+                Focused on web development, UI design, and practical implementation.
+              </p>
+              <ul class="checklist">
+                <li><span class="check">✓</span> Modern UI / Glassmorphism aesthetics</li>
+                <li><span class="check">✓</span> Web & application development fundamentals</li>
+                <li><span class="check">✓</span> Team-ready communication and growth mindset</li>
+              </ul>
+
+              <div class="timeline mini">
+                <div class="timeline__row">
+                  <div class="timeline__dot" aria-hidden="true"></div>
+                  <div class="timeline__content">
+                    <div class="timeline__title">Career Goal</div>
+                    <div class="timeline__desc">Become a Junior Software Developer working on scalable web and software systems.</div>
+                  </div>
+                </div>
+                <div class="timeline__row">
+                  <div class="timeline__dot" aria-hidden="true"></div>
+                  <div class="timeline__content">
+                    <div class="timeline__title">Learning Focus</div>
+                    <div class="timeline__desc">Front-end craft, backend logic, and database-driven apps.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass panel panel--stack">
+              <h2 class="panel__title">Quick Links</h2>
+              <div class="quick">
+                <a class="quick__item" href="#skills">Skills</a>
+                <a class="quick__item" href="#projects">Projects</a>
+                <a class="quick__item" href="#contact">Contact</a>
+              </div>
+              <div class="divider"></div>
+              <div class="mono muted">Asan Sur, Sison, Pangasinan · Available for learning + internships</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT (short professional background + passion + goals) -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section__header" data-reveal>
+            <h2 class="h2">About Me</h2>
+          </div>
+
+          <div class="grid-3">
+            <article class="glass card" data-reveal>
+              <h3 class="card__title">Passion</h3>
+              <p class="card__text">Software development, UI design, and building innovative digital solutions that feel premium and fast.</p>
+            </article>
+            <article class="glass card" data-reveal>
+              <h3 class="card__title">Continuous Learning</h3>
+              <p class="card__text">Always improving: refining UI systems, sharpening programming logic, and practicing clean implementation habits.</p>
+            </article>
+            <article class="glass card" data-reveal>
+              <h3 class="card__title">Career Goals</h3>
+              <p class="card__text">Targeting junior-level roles in web and software development—shipping reliable products with modern UX.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section__header" data-reveal>
+            <h2 class="h2">Skills</h2>
+          </div>
+
+          <div class="skills" role="list" aria-label="Skills">
+            <div class="skill" role="listitem" data-reveal><span class="skill__tag">HTML5</span></div>
+            <div class="skill" role="listitem" data-reveal><span class="skill__tag">CSS3</span></div>
+            <div class="skill" role="listitem" data-reveal><span class="skill__tag">Bootstrap</span></div>
+            <div class="skill" role="listitem" data-reveal><span class="skill__tag">JavaScript</span></div>
+            <div class="skill" role="listitem" data-reveal><span class="skill__tag">PHP</span></div>
+            <div class="skill" role="listitem" data-reveal><span class="skill__tag">Python</span></div>
+            <div class="skill" role="listitem" data-reveal><span class="skill__tag">Java</span></div>
+            <div class="skill" role="listitem" data-reveal><span class="skill__tag">C#</span></div>
+            <div class="skill" role="listitem" data-reveal><span class="skill__tag">MySQL</span></div>
+            <div class="skill" role="listitem" data-reveal><span class="skill__tag">Unity</span></div>
+            <div class="skill" role="listitem" data-reveal><span class="skill__tag">GitHub</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section__header" data-reveal>
+            <h2 class="h2">Projects Showcase</h2>
+          </div>
+
+          <div class="projects">
+            <!-- 1 -->
+            <article class="proj" data-tilt data-reveal>
+              <div class="proj__glass">
+                <div class="proj__top">
+                  <div class="proj__title">Restaurant Reservation and Employee Management System</div>
+                  <div class="proj__exp">Experience / Education</div>
+                </div>
+
+
+                <p class="proj__desc">A streamlined reservation and employee management system with organized workflows and clear UI.</p>
+
+                <div class="badges" aria-label="Tech stack badges">
+                  <span class="badge">PHP</span>
+                  <span class="badge">MySQL</span>
+                  <span class="badge">Bootstrap</span>
+                  <span class="badge">JavaScript</span>
+                </div>
+
+                
+
+                <div class="timeline">
+                  <div class="timeline__row">
+                    <div class="timeline__dot" aria-hidden="true"></div>
+                    <div class="timeline__content">
+                      <div class="timeline__title">BS Information Technology</div>
+                      <div class="timeline__desc">Academic project implementation foundation.</div>
+                    </div>
+                  </div>
+                </div>
+
+
+              </div>
+            </article>
+
+            <!-- 2 -->
+            <article class="proj" data-tilt data-reveal>
+              <div class="proj__glass">
+                <div class="proj__top">
+                  <div class="proj__title">Contact Management System with Role-Based Access</div>
+                  <div class="proj__exp">Experience / Education</div>
+                </div>
+
+                <p class="proj__desc">Role-based contact management with structured access control and a clean interface.</p>
+
+                <div class="badges">
+                  <span class="badge">PHP</span>
+                  <span class="badge">MySQL</span>
+                  <span class="badge">HTML5</span>
+                  <span class="badge">CSS3</span>
+                </div>
+
+                <div class="timeline">
+                  <div class="timeline__row">
+                    <div class="timeline__dot" aria-hidden="true"></div>
+                    <div class="timeline__content">
+                      <div class="timeline__title">Academic Software Projects</div>
+                      <div class="timeline__desc">Implemented secure UI patterns and structured data flows.</div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </article>
+
+            <!-- 3 -->
+            <article class="proj" data-tilt data-reveal>
+              <div class="proj__glass">
+                <div class="proj__top">
+                  <div class="proj__title">Dine Book Reservation System</div>
+                  <div class="proj__exp">Experience / Education</div>
+                </div>
+
+                <p class="proj__desc">A reservation system focused on quick booking, schedule clarity, and user-friendly navigation.</p>
+
+                <div class="badges">
+                  <span class="badge">JavaScript</span>
+                  <span class="badge">PHP</span>
+                  <span class="badge">MySQL</span>
+                  <span class="badge">Bootstrap</span>
+                </div>
+
+                <div class="timeline">
+                  <div class="timeline__row">
+                    <div class="timeline__dot" aria-hidden="true"></div>
+                    <div class="timeline__content">
+                      <div class="timeline__title">BS Information Technology</div>
+                      <div class="timeline__desc">UI-first approach and database-driven reservations.</div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </article>
+
+            <!-- 4 -->
+            <article class="proj" data-tilt data-reveal>
+              <div class="proj__glass">
+                <div class="proj__top">
+                  <div class="proj__title">Virtual Keyboard Application</div>
+                  <div class="proj__exp">Experience / Education</div>
+                </div>
+
+                <p class="proj__desc">A virtual keyboard app emphasizing responsiveness, UX clarity, and clean UI behavior.</p>
+
+                <div class="badges">
+                  <span class="badge">HTML5</span>
+                  <span class="badge">CSS3</span>
+                  <span class="badge">JavaScript</span>
+                  <span class="badge">Bootstrap</span>
+                </div>
+
+                <div class="timeline">
+                  <div class="timeline__row">
+                    <div class="timeline__dot" aria-hidden="true"></div>
+                    <div class="timeline__content">
+                      <div class="timeline__title">Academic Software Projects</div>
+                      <div class="timeline__desc">Built interactive UI and tested user flow design.</div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </article>
+
+            <!-- 5 -->
+            <article class="proj" data-tilt data-reveal>
+              <div class="proj__glass">
+                <div class="proj__top">
+                  <div class="proj__title">Financial Awareness Educational Game</div>
+                  <div class="proj__exp">Experience / Education</div>
+                </div>
+
+                <p class="proj__desc">An educational game designed to teach financial awareness with engaging mechanics and clear progress.</p>
+
+                <div class="badges">
+                  <span class="badge">Unity</span>
+                  <span class="badge">C#</span>
+                  <span class="badge">GitHub</span>
+                </div>
+
+                <div class="timeline">
+                  <div class="timeline__row">
+                    <div class="timeline__dot" aria-hidden="true"></div>
+                    <div class="timeline__content">
+                      <div class="timeline__title">Educational Game Project</div>
+                      <div class="timeline__desc">Created an interactive financial awareness experience with clear progression.</div>
+
+
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section__header" data-reveal>
+            <h2 class="h2">Contact</h2>
+          </div>
+
+          <div class="contact">
+            <div class="glass form" data-reveal>
+              <form id="contactForm" autocomplete="on">
+                <div class="form__row">
+                  <label>
+                    Name
+                    <input name="name" type="text" placeholder="Your name" required />
+                  </label>
+                  <label>
+                    Email
+                    <input name="email" type="email" placeholder="you@example.com" required />
+                  </label>
+                </div>
+
+                <label>
+                  Subject
+                  <input name="subject" type="text" placeholder="Job inquiry / Project collaboration" required />
+                </label>
+
+                <label>
+                  Message
+                  <textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
+                </label>
+
+                <div class="form__actions">
+                  <button class="btn btn--primary" type="submit">
+                    <span class="btn__glow" aria-hidden="true"></span>
+                    Send Message
+                  </button>
+                  <p class="form__note" id="formNote" aria-live="polite"></p>
+                </div>
+              </form>
+            </div>
+
+            <div class="glass details" data-reveal>
+              <h3 class="card__title">Direct Contact</h3>
+              <div class="info-grid">
+                <div class="info">
+                  <div class="info__label">Email</div>
+                  <div class="info__value mono">christianyasto941@gmail.com</div>
+                  <a class="link" href="mailto:christianyasto941@gmail.com">Send Email</a>
+                </div>
+                <div class="info">
+                  <div class="info__label">Phone</div>
+                  <div class="info__value mono">09518760592</div>
+                  <a class="link" href="tel:09518760592">Call</a>
+                </div>
+                <div class="info">
+                  <div class="info__label">Location</div>
+                  <div class="info__value">Asan Sur, Sison, Pangasinan</div>
+                </div>
+              </div>
+
+               <div class="divider"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__left">
+          <div class="footer__brand">Christian John O. Yasto</div>
+          <div class="footer__copy">© <span id="year"></span> · All rights reserved.</div>
+        </div>
+
+        <div class="footer__right" aria-label="Social links">
+          <a class="social" href="#" aria-label="GitHub">
+            <span class="social__icon" aria-hidden="true">⌁</span>
+            <span class="social__text">GitHub</span>
+          </a>
+          <a class="social" href="#" aria-label="LinkedIn">
+            <span class="social__icon" aria-hidden="true">⌬</span>
+            <span class="social__text">LinkedIn</span>
+          </a>
+          <a class="social" href="#" aria-label="Facebook">
+            <span class="social__icon" aria-hidden="true">⌂</span>
+            <span class="social__text">Facebook</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
